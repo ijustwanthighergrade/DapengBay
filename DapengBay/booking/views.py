@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
+
 from django.shortcuts import render,redirect
 # Create your views here.s
 
